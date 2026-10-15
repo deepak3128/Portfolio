@@ -73,8 +73,8 @@ export const projects: Project[] = [
       "Implemented responsive layouts and optimized performance for smooth experience across Android devices",
       "Demonstrated strong frontend architecture, state management, and data-driven UI skills",
     ],
-    liveUrl: "https://drive.google.com/file/d/1GWZH-mfanIVZzzyatomRZN44e0LN_kge/view?usp=drive_link",
-    githubUrl: "https://github.com/deepak3128/NavDot",
+    liveUrl: "https://drive.google.com/file/d/1xTU2F_FHHX3f4f5iPvIeKDxj__u4GX-c/view?usp=drive_link",
+    githubUrl: "https://github.com/deepak3128/Sabarmati",
     featured: true,
   },
   {
